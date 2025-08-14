@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEN LAUNCH - Full-Service Creative Agency</title>
+    <!-- Locomotive Scroll CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="loading">
+    <!-- Mobile Sidebar Menu -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">MODERNADCREATORS</div>
+            <button class="sidebar-close" id="sidebarClose">&times;</button>
+        </div>
+        <div class="sidebar-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#why-it-works">Why It Works</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="sidebar-footer">
+            <div class="sidebar-label">Creative Studio</div>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="nav-logo">MODERNADCREATORS</div>
+            </div>
+            <div class="nav-right">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#why-it-works">Why It Works</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="nav-label">Creative Studio</div>
+    </nav>
+
+    <!-- Dark Mode Toggle Button -->
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Video Background -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="" type="video/mp4">
+            <!-- Fallback for browsers that don't support the video tag -->
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="hero-content">
+            <h1>
+                WE ARE<br>
+                AD–CRATOR<br>
+                <span class="agency">AGENCY</span>
+            </h1>
+            <div class="hero-description">
+                The first full-stack Web3 creative agency integrating AI technology to deliver best-in-class client
+                experiences.
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+    <!-- Problems Section -->
+    <section class="problems-section" id="about">
+        <h1 class="title">Problems Clothing Brands Face</h1>
+
+        <div class="quote-container">
+            <div class="quote-card">
+                <div class="quote-mark">
+                    "
+                    <div class="step-number">1</div>
+                </div>
+                <div class="quote-content">
+                    <h3 class="quote-title">
+                        Budgets go out of control
+                        <div class="icon budget-icon"></div>
+                    </h3>
+                    <p class="quote-text">
+                        Small clothing shops spend ₹50K+ on one shoot, only to realize ongoing promotions demand more –
+                        draining cash that could stock new collections.
+                    </p>
+                </div>
+            </div>
+            <div class="quote-card">
+                <div class="quote-mark">
+                    "
+                    <div class="step-number">2</div>
+                </div>
+                <div class="quote-content">
+                    <h3 class="quote-title">
+                        Limited or unsuitable models
+                        <div class="icon model-icon"></div>
+                    </h3>
+                    <p class="quote-text">
+                        Ever seen a clothing ad where the model doesn't match the local vibe? Brands lose relatability
+                        because they can't afford diverse or custom-fit models.
+                    </p>
+                </div>
+            </div>
+            <div class="quote-card">
+                <div class="quote-mark">
+                    "
+                    <div class="step-number">3</div>
+                </div>
+                <div class="quote-content">
+                    <h3 class="quote-title">
+                        Weeks of waiting for campaigns
+                        <div class="icon time-icon"></div>
+                    </h3>
+                    <p class="quote-text">
+                        By the time a shop gets their ad, fashion trends have shifted. A lehenga campaign in December
+                        often reaches customers only in January – too late.
+                    </p>
+                </div>
+            </div>
+            <div class="quote-card">
+                <div class="quote-mark">
+                    "
+                    <div class="step-number">4</div>
+                </div>
+                <div class="quote-content">
+                    <h3 class="quote-title">
+                        Risk: Huge spend, poor results
+                        <div class="icon risk-icon"></div>
+                    </h3>
+                    <p class="quote-text">
+                        Even after ₹60K spent, an ad may flop online – poor engagement, wrong audience targeting, or
+                        visuals that fail to stand out against global fast-fashion giants.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+
+        <div class="background-effects">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+
+        <div class="main-container">
+            <div class="heading-section">
+                <h1 class="main-heading">The True Cost of<br>Traditional Advertising</h1>
+                <p class="heading-subtitle">Breaking down the hidden expenses behind professional campaigns</p>
+            </div>
+            <br><br>
+            <div class="infographic-container">
+                <div class="infographic">
+                    <div class="main-section">
+                        <div class="main-circle">
+                            <div class="main-title">PRODUCTION<br>BREAKDOWN</div>
+                            <div class="main-subtitle">Cost Analysis</div>
+                        </div>
+                        <div class="connection-line"></div>
+                    </div>
+
+                    <div class="steps-section">
+                        <div class="steps-container">
+                            <div class="step" data-step="1">
+                                <div class="step-connector"></div>
+                                <div class="step-content">
+                                    <div class="step-header">
+                                        <div class="step-number">01</div>
+                                        <div class="step-title">Camera Crew</div>
+                                        <div class="step-icon">📹</div>
+                                    </div>
+                                    <div class="step-cost">₹20,000 – ₹25,000</div>
+                                    <div class="step-description">Professional videographers, lighting technicians, and
+                                        camera operators for cinematic quality production</div>
+                                </div>
+                            </div>
+
+                            <div class="step" data-step="2">
+                                <div class="step-connector"></div>
+                                <div class="step-content">
+                                    <div class="step-header">
+                                        <div class="step-number">02</div>
+                                        <div class="step-title">Professional Models</div>
+                                        <div class="step-icon">👤</div>
+                                    </div>
+                                    <div class="step-cost">₹10,000 – ₹15,000</div>
+                                    <div class="step-description">Experienced talent and brand ambassadors who embody
+                                        your message with authenticity</div>
+                                </div>
+                            </div>
+
+                            <div class="step" data-step="3">
+                                <div class="step-connector"></div>
+                                <div class="step-content">
+                                    <div class="step-header">
+                                        <div class="step-number">03</div>
+                                        <div class="step-title">Makeup & Styling</div>
+                                        <div class="step-icon">💄</div>
+                                    </div>
+                                    <div class="step-cost">₹5,000 – ₹8,000</div>
+                                    <div class="step-description">Expert makeup artists and stylists ensuring flawless
+                                        appearance and brand consistency</div>
+                                </div>
+                            </div>
+
+                            <div class="step" data-step="4">
+                                <div class="step-connector"></div>
+                                <div class="step-content">
+                                    <div class="step-header">
+                                        <div class="step-number">04</div>
+                                        <div class="step-title">Studio/Location</div>
+                                        <div class="step-icon">🏢</div>
+                                    </div>
+                                    <div class="step-cost">₹5,000 – ₹8,000</div>
+                                    <div class="step-description">Premium studio facilities or exclusive location access
+                                        with professional-grade equipment</div>
+                                </div>
+                            </div>
+
+                            <div class="step" data-step="5">
+                                <div class="step-connector"></div>
+                                <div class="step-content">
+                                    <div class="step-header">
+                                        <div class="step-number">05</div>
+                                        <div class="step-title">Post-Production</div>
+                                        <div class="step-icon">✂</div>
+                                    </div>
+                                    <div class="step-cost">₹10,000 – ₹14,000</div>
+                                    <div class="step-description">Advanced editing, color grading, motion graphics, and
+                                        sound design for broadcast-ready content</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- <div class="total-section">
+                        <div class="total-cost">
+                            Total Investment: <strong>₹50,000 – ₹70,000</strong>
+                        </div>
+                    </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="stars-container">
+            <div class="star star-1"></div>
+            <div class="star star-2"></div>
+            <div class="star star-3"></div>
+        </div>
+
+        <div class="title">
+            <h1>
+                <span class="the">THE</span>
+                <span class="modern-ad">MODERNADCREATORS</span>
+                <span class="formula">FORMULA</span>
+            </h1>
+        </div>
+
+        <div class="lines-container">
+            <div class="line line-1"></div>
+            <div class="line line-2"></div>
+            <div class="line line-3"></div>
+            <div class="line line-4"></div>
+            <div class="line line-5"></div>
+        </div>
+    </div>
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+    <br><br><br>
+    <!-- service-section -->
+    <section id="services">
+
+        <!-- 5th part -->
+        <div class="magazine-page">
+            <div class="content-grid">
+                <!-- Left column -->
+                <div class="left-column">
+                    <div class="subtitle-text">
+                        COLLECTIONS EN PARTNERSHIP MET ARIST ALICIAMH<br>
+                        ET CHAMBRE04 COLLECTIVE
+                    </div>
+
+                    <h1 class="main-title">IMAGE</h1>
+
+                    <div class="product-section">
+                        <h2>1. Product Photos & Videos</h2>
+
+                        <h3>Product Photos</h3>
+                        <strong>AI-powered product photography redefined</strong><br>
+                        <strong>Affordable range</strong>: ₹499 per image + custom
+
+                        <hr>
+
+                        <h3>Product Videos</h3>
+                        <strong>AI-powered product videography redefined</strong><br>
+                        <strong>Affordable range</strong>: ₹999–₹4,999 per video
+                    </div>
+                </div>
+                <!-- Right column -->
+                <div class="right-column">
+                    <div class="image-container image-1">
+                        <img src="https://i.pinimg.com/736x/b8/da/9e/b8da9eb0dd1dbf27ee8dc04bc9d4b4ce.jpg"
+                            alt="Professional Fashion Model Photography" loading="lazy">
+                    </div>
+
+                    <div class="image-container image-2">
+                        <img src="https://i.pinimg.com/736x/86/4c/ce/864cce5df4db7e1380236d715ed93645.jpg"
+                            alt="Fashion Accessories Photography" loading="lazy">
+                    </div>
+                    <div class="image-container image-3">
+                        <img src="https://i.pinimg.com/736x/d8/81/8d/d8818d5615424f3c08ae9dc5faeb3eaf.jpg"
+                            alt="Product Photography Cosmetics" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="refresh-btn" id="refreshBtn">↻</div>
+        <br><br><br>
+        <!-- service-section -->
+
+        <section>
+            <div class="loading-overlay-7" id="loadingOverlay7">
+                <div class="loading-spinner-7"></div>
+            </div>
+            <div class="magazine-page-7">
+                <div class="content-grid-7">
+                    <!-- LEFT column - IMAGES (MIRRORED) -->
+                    <div class="left-column-7">
+                        <div class="image-container-7 image-1-7">
+                            <img src="image/a-hyper-realistic-beauty-editorial-photo_gqbxUZTrTRq2dUnZMmbiuw_TIxYzR1TSUWpcAtpfDjE5g.jpeg"
+                                alt="AI-powered Product Photography Portfolio" loading="lazy" class="product-image-7">
+                        </div>
+
+                        <div class="image-container-7 image-2-7">
+                            <img src="image/a-soft-romantic-portrait-photograph-of-b_-cJAXyUmRoaGA6UbqsOVIw_uK2zyv4TTy2VkrR0Zt1PUQ.jpeg"
+                                alt="Professional Product Videography Setup" loading="lazy" class="product-image-7">
+                        </div>
+                        <div class="image-container-7 image-3-7">
+                            <img src="image/a-soft-studio-portrait-photograph-showca_gS2EXLnNRmiCMBA8RU_aRg_MtBFjUvGS76zWg-U40IVTg.jpeg"
+                                alt="Custom Product Photography Range" loading="lazy" class="product-image-7">
+                        </div>
+                    </div>
+                    <!-- RIGHT column - TEXT (MIRRORED) -->
+                    <div class="right-column-7">
+                        <div class="subtitle-text-7">
+                            COLLECTIONS EN PARTNERSHIP MET ARIST ALICIAMH<br>
+                            ET CHAMBRE04 COLLECTIVE
+                        </div>
+
+                        <h1 class="main-title-7">PRO+MOD</h1>
+
+                        <div class="product-section-7">
+                            <h2 class="section-heading-7">1. Product + Modle Photos & Videos</h2>
+
+                            <h3 class="service-title-7">Product Photos</h3>
+                            <strong class="service-description-7">AI-powered product photography redefined</strong><br>
+                            <strong class="pricing-7">Affordable range</strong>: ₹499 per image + custom
+
+                            <hr class="divider-7">
+
+                            <h3 class="service-title-7">Product Videos</h3>
+                            <strong class="service-description-7">AI-powered product videography redefined</strong><br>
+                            <strong class="pricing-7">Affordable range</strong>: ₹999–₹4,999 per video
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="refresh-btn-7" id="refreshBtn7">↻</div>
+        </section>
+        <br><br><br><br>
+        <!-- service-section -->
+        <section>
+            <!-- 6th part -->
+            <div class="magazine-page">
+                <div class="content-grid">
+                    <!-- Left column -->
+                    <div class="left-column">
+                        <div class="subtitle-text">
+                            COLLECTIONS EN PARTNERSHIP MET ARIST ALICIAMH<br>
+                            ET CHAMBRE04 COLLECTIVE
+                        </div>
+
+                        <h1 class="main-title">STORY </h1>
+                        <main> TELLING....</main>
+                        <br><br>
+
+                        <div class="product-section">
+                            <h2>1. Product Photos & Videos</h2>
+
+                            <h3>Product Photos</h3>
+                            <strong>AI-powered product photography redefined</strong><br>
+                            <strong>Affordable range</strong>: ₹499 per image + custom
+
+                            <hr>
+
+                            <h3>Product Videos</h3>
+                            <strong>AI-powered product videography redefined</strong><br>
+                            <strong>Affordable range</strong>: ₹999–₹4,999 per video
+                        </div>
+                    </div>
+                    <!-- Right column -->
+                    <div class="right-column">
+                        <div class="image-container image-1">
+                            <img src="image/a-luminous-soft-focus-portrait-photograp_wzHyrJejRPiCpHL5zlkFPQ_Yobn9ehiSmGoG1szebQR7g.jpeg"
+                                alt="Professional Fashion Model Photography" loading="lazy">
+                        </div>
+
+                        <div class="image-container image-2">
+                            <img src="image/a-captivating-portrait-photograph-of-a-y_IQhkii7kRvWYLrN1g5E1lA_unoDM0kWQ5-WoDFYAOtpSw.jpeg"
+                                alt="Fashion Accessories Photography" loading="lazy">
+                        </div>
+                        <div class="image-container image-3">
+                            <img src="image/a-vibrant-cinematic-portrait-photograph-_oahbRDOOQRupPbylxpHJgA_rj_u5XwZTR62bUNeaZHJAg.jpeg"
+                                alt="Product Photography Cosmetics" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="refresh-btn" id="refreshBtn">↻</div>
+        </section>
+        <br><br><br><br>
+        <!-- service-section -->
+
+        <section>
+            <div class="loading-overlay-7" id="loadingOverlay7">
+                <div class="loading-spinner-7"></div>
+            </div>
+            <div class="magazine-page-7">
+                <div class="content-grid-7">
+                    <!-- LEFT column - IMAGES (MIRRORED) -->
+                    <div class="left-column-7">
+                        <div class="image-container-7 image-1-7">
+                            <img src="image/a-photo-of-a-young-woman-with-a-pixie-bo_r1q__nKnRfO12jvW3CQ2EA_laFBlMBwTvWZwQ5AQJd0Ew.jpeg"
+                                alt="AI-powered Product Photography Portfolio" loading="lazy" class="product-image-7">
+                        </div>
+
+                        <div class="image-container-7 image-2-7">
+                            <img src="image/a-studio-portrait-photograph-of-a-young-_xLgrE9lBQce4cP7qLpzE8A_EQym7f1mTvyjdd8aGyrP0A.jpeg"
+                                alt="Professional Product Videography Setup" loading="lazy" class="product-image-7">
+                        </div>
+                        <div class="image-container-7 image-3-7">
+                            <img src="image/a-captivating-portrait-photograph-of-a-y_IQhkii7kRvWYLrN1g5E1lA_unoDM0kWQ5-WoDFYAOtpSw.jpeg"
+                                alt="Custom Product Photography Range" loading="lazy" class="product-image-7">
+                        </div>
+                    </div>
+                    <!-- RIGHT column - TEXT (MIRRORED) -->
+                    <div class="right-column-7">
+                        <div class="subtitle-text-7">
+                            COLLECTIONS EN PARTNERSHIP MET ARIST ALICIAMH<br>
+                            ET CHAMBRE04 COLLECTIVE
+                        </div>
+
+                        <h1 class="main-title-7">MODLE</h1>
+                        <main>AI - MODLES..</main>
+                        <br>
+                        <div class="product-section-7">
+                            <h2 class="section-heading-7">1. Product + Modle Photos & Videos</h2>
+
+                            <h3 class="service-title-7">Product Photos</h3>
+                            <strong class="service-description-7">AI-powered product photography redefined</strong><br>
+                            <strong class="pricing-7">Affordable range</strong>: ₹499 per image + custom
+
+                            <hr class="divider-7">
+
+                            <h3 class="service-title-7">Product Videos</h3>
+                            <strong class="service-description-7">AI-powered product videography redefined</strong><br>
+                            <strong class="pricing-7">Affordable range</strong>: ₹999–₹4,999 per video
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="refresh-btn-7" id="refreshBtn7">↻</div>
+        </section>
+    </section>
+
+    <!-- Why It Works Section -->
+    <section id="why-it-works">
+        <div class="progress-bar-10"></div>
+        <div class="scroll-indicator-10">
+            <div class="dot-10 active" data-section="0"></div>
+            <div class="dot-10" data-section="1"></div>
+            <div class="dot-10" data-section="2"></div>
+            <div class="dot-10" data-section="3"></div>
+            <div class="dot-10" data-section="4"></div>
+            <div class="dot-10" data-section="5"></div>
+            <div class="dot-10" data-section="6"></div>
+            <div class="dot-10" data-section="7"></div>
+            <div class="dot-10" data-section="8"></div>
+            <div class="dot-10" data-section="9"></div>
+        </div>
+        <!-- Section 1 -->
+        <div class="section-10 animate">
+
+            <div class="container-10">
+                <div class="header-10">
+                    <div class="header-text-10">Brand Advantage</div>
+                    <div class="header-text-10">Proven Impact</div>
+                </div>
+                <h1 class="main-title-10">Why It Works</h1>
+                <div class="cards-grid-10">
+                    <div class="card-10">
+                        <div class="card-number-10">1</div>
+                        <h3 class="card-title-10">Cost-Efficient Excellence –</h3>
+                        <p class="card-content-10">
+                            We deliver high-end, brand-worthy visuals without the massive production costs of
+                            traditional shoots. Brands save up to 80% of their ad budget, freeing resources for
+                            marketing, stock, or store upgrades.
+                        </p>
+                    </div>
+                    <div class="card-10">
+                        <div class="card-number-10">2</div>
+                        <h3 class="card-title-10">Unlimited Creative Possibilities –</h3>
+                        <p class="card-content-10">
+                            No restrictions on models, settings, or styles. Want your product in Paris at sunrise? Or
+                            styled with a futuristic twist? We create it without location, season, or availability
+                            limits.
+                        </p>
+                    </div>
+                    <div class="card-10">
+                        <div class="card-number-10">3</div>
+                        <h3 class="card-title-10">Lightning-Fast Campaign Turnaround –</h3>
+                        <p class="card-content-10">
+                            Forget the long waits of traditional production. Your fully scripted, edited, and
+                            market-ready campaigns are delivered in days, ensuring you capitalize on trends instantly.
+                        </p>
+                    </div>
+                    <div class="card-10">
+                        <div class="card-number-10">4</div>
+                        <h3 class="card-title-10">Low-Risk, High-Return Marketing –</h3>
+                        <p class="card-content-10">
+                            Test multiple ad variations quickly and affordably. Double down only on what performs best,
+                            reducing wasted spend and maximizing ROI.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact-section -->
+    <!-- Floating Contact Icon -->
+    <a href="#contact" class="contact-icon">📩</a>
+    <!-- Contact Section -->
+    <div id="contact" class="contact-page">
+        <div class="contact-grid">
+            <div class="contact-form-card">
+                <h2 class="form-title">Reach Out</h2>
+                <p class="form-subtitle">Let's start a conversation about your project.</p>
+                <form class="contact-form" action="https://formsubmit.co/adityapandey01012007@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info-card">
+                <h1 class="contact-title">Hello there!</h1>
+                <p class="contact-description">
+                    I'm excited to hear from you. Whether you have a question about my work, a project idea, or just
+                    want to connect, please feel free to reach out. I'm always looking for new creative challenges.
+                </p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>Hoodko-Bhilai.. (Durg)</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>modeerncreators@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>GET IN TOUCH</h3>
+                        <div class="social-links">
+                            <a href="https://wa.me/919926064279" target="_blank" aria-label="WhatsApp">W</a>
+                            <a href="https://instagram.com/modernadcreators" target="_blank"
+                                aria-label="Instagram">I</a>
+                            <a href="https://twitter.com" target="_blank" aria-label="Twitter">X</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Locomotive Scroll JS -->
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+
